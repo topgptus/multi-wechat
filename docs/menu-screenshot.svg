@@ -1,0 +1,31 @@
+<svg width="980" height="760" viewBox="0 0 980 760" xmlns="http://www.w3.org/2000/svg">
+  <rect width="980" height="760" fill="#f7f7f4"/>
+  <rect x="26" y="24" width="928" height="712" rx="10" fill="#ffffff" stroke="#dddddd"/>
+  <text x="48" y="62" font-size="19" font-family="Menlo, Monaco, Consolas, 'Noto Sans Mono CJK SC', monospace" fill="#1f2328">
+    <tspan x="48" dy="0">微信多开管理工具</tspan>
+    <tspan x="48" dy="28">当前账号：未选择</tspan>
+    <tspan x="48" dy="28">1) 选择当前账号</tspan>
+    <tspan x="48" dy="28">2) 查看全部账号 / 切换账号</tspan>
+    <tspan x="48" dy="28">3) 创建新账号实例</tspan>
+    <tspan x="48" dy="28">4) 启动当前账号（未选择时会先让你选）</tspan>
+    <tspan x="48" dy="28">5) 重建当前账号应用（仅副本）</tspan>
+    <tspan x="48" dy="28">6) 重命名当前账号（仅副本）</tspan>
+    <tspan x="48" dy="28">7) 删除当前账号实例（仅副本）</tspan>
+    <tspan x="48" dy="28">8) 启动全部副本</tspan>
+    <tspan x="48" dy="28">9) 查看操作历史</tspan>
+    <tspan x="48" dy="28">10) 环境诊断</tspan>
+    <tspan x="48" dy="28">0) 退出</tspan>
+    <tspan x="48" dy="34">请选择：2</tspan>
+    <tspan x="48" dy="34">账号列表：</tspan>
+    <tspan x="48" dy="28">- #1 主号（原版微信） | com.tencent.xinWeChat  | app存在 | 数据目录存在 | 版本 4.1.9 | 原版主号</tspan>
+    <tspan x="48" dy="28">- #2 工作号         | com.tencent.xinWeChat2 | app存在 | 数据目录存在 | 版本 4.1.9</tspan>
+    <tspan x="48" dy="28">- #3 生活号         | com.tencent.xinWeChat3 | app存在 | 数据目录未创建 | 版本 4.1.9</tspan>
+    <tspan x="48" dy="34">输入账号编号可切换当前账号；直接回车返回菜单：3</tspan>
+    <tspan x="48" dy="34">当前账号已切换为：#3 生活号</tspan>
+    <tspan x="48" dy="28">- Bundle ID：com.tencent.xinWeChat3</tspan>
+    <tspan x="48" dy="28">- 应用路径：/Applications/WeChat3.app</tspan>
+    <tspan x="48" dy="28">- 数据目录：/Users/samni/Library/Containers/com.tencent.xinWeChat3</tspan>
+    <tspan x="48" dy="28">- 应用状态：存在</tspan>
+    <tspan x="48" dy="28">- 数据状态：未创建</tspan>
+  </text>
+</svg>
